@@ -8,6 +8,9 @@ https://code.visualstudio.com/docs/cpp/config-wsl
 競プロにおいてはgccのc++14を使っておくのが無難。
 
 # 基本文法
+https://gist.github.com/rigibun/7905920
+https://qiita.com/kawa-Kotaro/items/782bc31b64e4ee13649a
+
 - 標準入力
   cin >> val;
 - 標準出力
